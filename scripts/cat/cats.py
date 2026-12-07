@@ -410,69 +410,9 @@ class Cat:
                 )
                 return
 
-            if game.clan:
-                instructor = self.status.fetch_clan_object(game.clan).instructor
-                if not instructor:
-                    instructor = game.clan.instructor
+            cat_default_afterlife_id = CatGroup.UNKNOWN_RESIDENCE_ID
 
-                game.updated_afterlife_cats.add(self)
-
-                cat_default_afterlife_id = self.status.get_default_afterlife_id()
-            else:
-                cat_default_afterlife_id = CatGroup.UNKNOWN_RESIDENCE_ID
-            if cat_default_afterlife_id == CatGroup.UNKNOWN_RESIDENCE_ID:
-                pass
-
-            # kits are auto-accepted
-            elif self.age in (CatAge.KITTEN, CatAge.NEWBORN):
-                self.history.add_afterlife_acceptance(
-                    instructor.status.group
-                    if instructor
-                    else CatGroup.STARCLAN,
-                    is_kit=True,
-                )
-            else:
-                cat_skills = self.skills.get_skill_dict()
-                if cat_default_afterlife_id == CatGroup.STARCLAN_ID:
-                    affinity = self.starclan_affinity
-                    skill_match = SkillPath.STAR
-                    skill_conflict = SkillPath.DARK
-
-                    afterlife_group = CatGroup.STARCLAN
-                    rejected_ID = CatGroup.DARK_FOREST_ID
-                else:
-                    affinity = self.dark_forest_affinity
-                    skill_match = SkillPath.DARK
-                    skill_conflict = SkillPath.STAR
-
-                    afterlife_group = CatGroup.DARK_FOREST
-                    rejected_ID = CatGroup.STARCLAN_ID
-
-                # scales with skill tier
-                affinity += get_config("affinity.skill_favor.match") * cat_skills.get(
-                    skill_match, 0
-                )
-                affinity += get_config(
-                    "affinity.skill_favor.conflict"
-                ) * cat_skills.get(skill_conflict, 0)
-
-                # afterlife does not like this cat
-                if affinity < 0:
-                    # might send them to the opposite afterlife instead
-                    if random() < abs(affinity / 100):
-                        self.history.add_afterlife_acceptance(
-                            afterlife_group, rejected=True
-                        )
-                        self.status.send_to_afterlife(rejected_ID)
-                        return
-                    # fine, they can go to afterlife, but some cats don't like it
-                    self.history.add_afterlife_acceptance(
-                        afterlife_group, contentious=True
-                    )
-                # afterlife thinks this cat is ok
-                else:
-                    self.history.add_afterlife_acceptance(afterlife_group)
-            self.status.send_to_afterlife()
+            self.status.send_to_afterlife(CatGroup.UNKNOWN_RESIDENCE_ID)
 
     @property
     def dead_for(self) -> int:

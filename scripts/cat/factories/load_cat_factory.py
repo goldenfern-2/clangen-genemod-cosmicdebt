@@ -115,6 +115,8 @@ class LoadCatFactory(BaseCatFactory):
             dark_forest=kwargs.get("dark_forest_affinity", 0),
         )
 
+        cosmic_debt=kwargs.get("cosmic_debt")
+
         cat_params = {
             "ID": cls.cat_id,
             "gender_dict": gender,
@@ -124,6 +126,7 @@ class LoadCatFactory(BaseCatFactory):
             "pelt": pelt,
             "moons": kwargs["moons"],
             "status": status,
+            "cosmic_debt": cosmic_debt,
             "backstory": backstory,
             "skills": skills,
             "personality": cls._build_personality(
