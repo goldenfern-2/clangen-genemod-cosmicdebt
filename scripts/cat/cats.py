@@ -410,9 +410,12 @@ class Cat:
                 )
                 return
 
-            cat_default_afterlife_id = CatGroup.UNKNOWN_RESIDENCE_ID
+            cat_afterlife_send_to = CatGroup.UNKNOWN_RESIDENCE_ID
 
-            self.status.send_to_afterlife(CatGroup.UNKNOWN_RESIDENCE_ID)
+            if self.cosmic_debt <= -10:
+                cat_afterlife_send_to = CatGroup.STARCLAN_ID
+
+            self.status.send_to_afterlife(cat_afterlife_send_to)
 
     @property
     def dead_for(self) -> int:
