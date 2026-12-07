@@ -96,6 +96,8 @@ class NewCatFactory(BaseCatFactory, ABC):
         if isinstance(mate, str):
             mate = [mate]
 
+        cosmic_debt = 0
+
         cat_params = {
             "ID": cls.get_free_id(),
             "gender_dict": gender_dict,
@@ -105,6 +107,7 @@ class NewCatFactory(BaseCatFactory, ABC):
             "passes": passes,
             "moons": moons,
             "status": status,
+            "cosmic_debt": cosmic_debt,
             "backstory": overrides.get(
                 "backstory",
                 cls._get_random_backstory_from_status(status, age),

@@ -149,6 +149,7 @@ class Cat:
         *,
         example=False,
         faded=False,
+        cosmic_debt: float
         **kwargs,
     ):
         """
@@ -251,6 +252,7 @@ class Cat:
         self.thought = ""
         self.next_thought_type: CatThought = None
         self.assign_thought()
+        self.cosmic_debt = cosmic_debt
 
         # conditions setup
         self.temporary_conditions: list[TemporaryCondition] = []
@@ -2451,6 +2453,7 @@ class Cat:
                 "status": self.status.get_status_dict(),
                 "dark_forest_affinity": self.dark_forest_affinity,
                 "starclan_affinity": self.starclan_affinity,
+                "cosmic_debt": self.cosmic_debt,
                 "backstory": self.backstory or None,
                 "moons": self.moons,
                 "trait": self.personality.trait,
