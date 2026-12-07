@@ -10577,5 +10577,29 @@
                 "death": "m_c was killed by a predator on a solo hunt."
             }
             ]
+    },
+    {
+        "event_id": "gen_death_cosmicdebt_low",
+        "location": [
+            "any"
+        ],
+        "season": [
+            "any"
+        ],
+        "tags": [ ],
+        "frequency": 0,
+        "event_text": "m_c was reclaimed by the cosmos.",
+        "m_c": {
+            "dies": true,
+            "min_cosmic_debt": 0
+        },
+        "history": [
+            {
+                "cats": [
+                    "m_c"
+                ],
+                "death": "m_c was reclaimed by the cosmos."
+            }
+        ]
     }
 ]

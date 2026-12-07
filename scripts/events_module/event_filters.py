@@ -558,6 +558,8 @@ def event_for_cat(
         "current_exp": _check_cat_exp,
         "name": _check_cat_name,
         "accessory": _check_cat_accessory,
+        "min_cosmic_debt": _check_cat_min_cosmic_debt,
+        "max_cosmic_debt": _check_cat_max_cosmic_debt
     }
 
     for param, func in func_lookup.items():
@@ -1198,6 +1200,35 @@ def _check_cat_accessory(cat, accessory: list) -> bool:
             return not is_exclusionary
 
     return is_exclusionary
+
+def _check_cat_min_cosmic_debt(cat, cosmic_debt: float) -> bool:
+    """
+    Checks if the cat has the required CD
+    """
+
+    if not cosmic_debt:
+        return True
+
+    if cat.cosmic_debt >= cosmic_debt:
+        return True
+
+    return False
+
+def _check_cat_max_cosmic_debt(cat, cosmic_debt: float) -> bool:
+    """
+    Checks if the cat has the required CD
+    """
+
+    if not cosmic_debt:
+        return True
+
+    if cat.cosmic_debt <= cosmic_debt:
+        return True
+
+    return False
+
+
+
 
 
 def cat_for_event(

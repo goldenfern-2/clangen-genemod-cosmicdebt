@@ -136,6 +136,11 @@ class ShortEvent:
                 self.m_c["dies"] = False
             if "gender" not in self.m_c:
                 self.m_c["gender"] = []
+            if "min_cosmic_debt" not in self.m_c:
+                self.m_c["min_cosmic_debt"] = -999
+            if "max_cosmic_debt" not in self.m_c:
+                self.m_c["max_cosmic_debt"] = 999
+
 
         self.r_c = r_c if r_c else {}
         if self.r_c:
