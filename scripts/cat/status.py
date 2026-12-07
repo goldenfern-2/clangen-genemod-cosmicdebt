@@ -603,21 +603,7 @@ class Status:
         Clancats and former Clancats go to their guide's afterlife, while outsiders
         go to the unknown residence.
         """
-        # if we have an outsider who has never been a clancat, they go to the unknown residence
-        if self.is_outsider and (
-            self.is_exiled(CatGroup.PLAYER_CLAN_ID) or not self.is_former_clancat
-        ):
-            return CatGroup.UNKNOWN_RESIDENCE_ID
-
-        # meanwhile clan cats go wherever their guide points them
-        if game.clan:
-            if instructor := self.fetch_clan_object(game.clan).instructor:
-                return instructor.status.group_ID
-            elif not game.clan.instructor:
-                return CatGroup.STARCLAN_ID
-            else:
-                return game.clan.instructor.status.group_ID
-        return CatGroup.STARCLAN_ID
+        return CatGroup.UNKNOWN_RESIDENCE_ID
 
     def send_to_afterlife(self, target_ID: str = None):
         """
