@@ -123,5 +123,10 @@
         "category": "terrain",
         "biome": ["any"],
         "tags": ["Twolegs:present", "danger"]
+    },
+    "moon_jukebox": {
+        "category": "moonplace",
+        "biome": ["any"],
+        "tags": ["Twolegs:abandoned"]
     }
 }

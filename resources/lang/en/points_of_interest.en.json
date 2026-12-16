@@ -24,6 +24,7 @@
         "terrain_batcaves": "the bat caves",
         "terrain_carrionbeach": "the carrionbeach",
         "terrain_abandonednest": "the abandoned Twoleg nest",
-        "terrain_thunderpath": "the Thunderpath"
+        "terrain_thunderpath": "the Thunderpath",
+        "moon_jukebox": "the Cosmic Selector"
     }
 }
