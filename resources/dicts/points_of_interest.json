@@ -14,26 +14,6 @@
         "biome": ["any"],
         "tags": ["Twolegs:abandoned"]
     },
-    "moon_meteor": {
-        "category": "moonplace",
-        "biome": ["any"],
-        "tags": ["rocks"]
-    },
-    "moon_pool": {
-        "category": "moonplace",
-        "biome": ["any"],
-        "tags": ["water:still"]
-    },
-    "moon_cave": {
-        "category": "moonplace",
-        "biome": ["any"],
-        "tags": ["cave", "rocks", "maze"]
-    },
-    "moon_mothermouth": {
-        "category": "moonplace",
-        "biome": ["any"],
-        "tags": ["cave", "rocks", "covered"]
-    },
     "terrain_lake": {
         "category": "terrain",
         "biome": ["any"],
