@@ -1075,10 +1075,10 @@ class ShortEvent:
             self.herb_notice = i18n.t(
                 "screens.med_den.gain_event", herbs=adjust_list_text(herb_list)
             )
-    def handle_cosmic_debt_change(self, cd_change):
-        new_cd = self.cosmic_debt 
+    def handle_cosmic_debt_change(self, cat, cd_change):
+        new_cd = cat.cosmic_debt()
         new_cd += cd_change
-        self.cosmic_debt = new_cd
+        cat.cosmic_debt = new_cd
 
 
     def __repr__(self):
