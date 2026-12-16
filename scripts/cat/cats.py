@@ -149,7 +149,9 @@ class Cat:
         *,
         example=False,
         faded=False,
-        cosmic_debt: float
+        cosmic_debt: float,
+        cd_gain_mod: float,
+        cd_loss_mod: float,
         **kwargs,
     ):
         """
@@ -252,7 +254,10 @@ class Cat:
         self.thought = ""
         self.next_thought_type: CatThought = None
         self.assign_thought()
+
         self.cosmic_debt = cosmic_debt
+        self.cd_gain_mod = cd_gain_mod
+        self.cd_loss_mod = cd_loss_mod
 
         # conditions setup
         self.temporary_conditions: list[TemporaryCondition] = []
@@ -2269,6 +2274,15 @@ class Cat:
         return i18n.t(f"cat.skills.{self.experience_level}")
 
     @property
+    def cosmic_debt(self):
+        return self.cosmic_debt
+
+    @cosmic_debt.setter
+    def cosmic_debt(self, cosmic_debt: float):
+        cosmic_debt = 0
+        self.cosmic_debt = cosmic_debt
+
+    @property
     def moons(self):
         return self._moons
 
@@ -2397,6 +2411,8 @@ class Cat:
                 "dark_forest_affinity": self.dark_forest_affinity,
                 "starclan_affinity": self.starclan_affinity,
                 "cosmic_debt": self.cosmic_debt,
+                "cd_gain_mod": self.cd_gain_mod,
+                "cd_loss_mod": self.cd_loss_mod,
                 "backstory": self.backstory or None,
                 "moons": self.moons,
                 "trait": self.personality.trait,

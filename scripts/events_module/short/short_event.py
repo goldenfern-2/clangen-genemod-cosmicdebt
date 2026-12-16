@@ -140,6 +140,8 @@ class ShortEvent:
                 self.m_c["min_cosmic_debt"] = -999
             if "max_cosmic_debt" not in self.m_c:
                 self.m_c["max_cosmic_debt"] = 999
+            if "cosmic_debt_change" not in self.m_c:
+                self.m_c["cosmic_debt_change"] = 0
 
 
         self.r_c = r_c if r_c else {}
@@ -182,6 +184,12 @@ class ShortEvent:
                     r_c_info["dies"] = False
                 if "gender" not in r_c_info:
                     r_c_info["gender"] = []
+                if "min_cosmic_debt" not in self.r_c:
+                    r_c_info["min_cosmic_debt"] = -999
+                if "max_cosmic_debt" not in self.r_c:
+                    r_c_info["max_cosmic_debt"] = 999
+                if "cosmic_debt_change" not in self.r_c:
+                    r_c_info["cosmic_debt_change"] = 0
 
         self.new_cat_attributes = new_cat if new_cat else []
         self.exclude_involved = exclude_involved if exclude_involved else []
@@ -1067,6 +1075,11 @@ class ShortEvent:
             self.herb_notice = i18n.t(
                 "screens.med_den.gain_event", herbs=adjust_list_text(herb_list)
             )
+    def handle_cosmic_debt_change(self, cd_change):
+        new_cd = self.cosmic_debt 
+        new_cd += cd_change
+        self.cosmic_debt = new_cd
+
 
     def __repr__(self):
         return f"{self.event_id} ({self.sub_type})"
