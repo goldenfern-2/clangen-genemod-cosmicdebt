@@ -391,6 +391,13 @@ class ShortEvent:
                 dark_forest_change=get_config("affinity.murder.dark_forest_change"),
             )
 
+        # affect cd
+        if self.m_c["cosmic_debt_change"]:
+            self.handle_cosmic_debt_change(self.m_c, self.m_c["cosmic_debt_change"])
+        if self.r_c["cosmic_debt_change"]:
+            self.handle_cosmic_debt_change(self.r_c, self.r_c["cosmic_debt_change"])
+
+
         # adjust text again to account for info that wasn't available when we do rel changes
         self.text = event_text_adjust(
             Cat,
@@ -1076,8 +1083,15 @@ class ShortEvent:
                 "screens.med_den.gain_event", herbs=adjust_list_text(herb_list)
             )
     def handle_cosmic_debt_change(self, cat, cd_change):
+        """changes a cat's CD if specified in the event"""
         new_cd = cat.cosmic_debt()
+        if cd_change < 0:
+            cd_change = cd_change * cat.cd_loss_mod
+        elif cd_change > 0:
+            cd_change = cd_change * cat.cd_gain_mod
+
         new_cd += cd_change
+        
         cat.cosmic_debt = new_cd
 
 

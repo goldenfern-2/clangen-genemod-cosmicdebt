@@ -96,5 +96,22 @@
         },
         "frequency": 0,
         "event_text": "visited some random terrain - POI"
+    },
+    {
+        "event_id": "debug_misc_cd_add",
+        "location": [
+            "any"
+        ],
+        "season": [
+            "any"
+        ],
+        "poi": {
+            "category": "terrain"
+        },
+        "m_c": {
+            "cosmic_debt_change": 5
+        },
+        "frequency": 0,
+        "event_text": "added 5 to CD of cat: m_c"
     }
 ]
