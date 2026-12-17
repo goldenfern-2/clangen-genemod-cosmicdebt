@@ -184,11 +184,11 @@ class ShortEvent:
                     r_c_info["dies"] = False
                 if "gender" not in r_c_info:
                     r_c_info["gender"] = []
-                if "min_cosmic_debt" not in self.r_c:
+                if "min_cosmic_debt" not in r_c_info:
                     r_c_info["min_cosmic_debt"] = -999
-                if "max_cosmic_debt" not in self.r_c:
+                if "max_cosmic_debt" not in r_c_info:
                     r_c_info["max_cosmic_debt"] = 999
-                if "cosmic_debt_change" not in self.r_c:
+                if "cosmic_debt_change" not in r_c_info:
                     r_c_info["cosmic_debt_change"] = 0
 
         self.new_cat_attributes = new_cat if new_cat else []
@@ -255,6 +255,8 @@ class ShortEvent:
         self.new_cats.clear()
         self.multi_cat_objects.clear()
         self.dead_cat_objects.clear()
+
+        print(self.event_id)
 
         if other_clan:
             self.other_clan_name = other_clan.name
@@ -394,8 +396,6 @@ class ShortEvent:
         # affect cd
         if self.m_c["cosmic_debt_change"] != 0:
             self.handle_cosmic_debt_change(self.main_cat, self.m_c["cosmic_debt_change"])
-        if self.m_c["cosmic_debt_change"] != 0:
-            self.handle_cosmic_debt_change(self.random_cat, self.r_c["cosmic_debt_change"])
 
         
 
