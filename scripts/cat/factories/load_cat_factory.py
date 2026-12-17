@@ -117,6 +117,9 @@ class LoadCatFactory(BaseCatFactory):
 
         cosmic_debt=kwargs.get("cosmic_debt")
 
+        cd_gain_mod = kwargs.get("cd_gain_mod")
+        cd_loss_mod = kwargs.get("cd_loss_mod")
+
         cat_params = {
             "ID": cls.cat_id,
             "gender_dict": gender,
@@ -127,6 +130,8 @@ class LoadCatFactory(BaseCatFactory):
             "moons": kwargs["moons"],
             "status": status,
             "cosmic_debt": cosmic_debt,
+            "cd_gain_mod": cd_gain_mod,
+            "cd_loss_mod": cd_loss_mod,
             "backstory": backstory,
             "skills": skills,
             "personality": cls._build_personality(

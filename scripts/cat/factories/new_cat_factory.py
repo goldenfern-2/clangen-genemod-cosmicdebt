@@ -97,6 +97,8 @@ class NewCatFactory(BaseCatFactory, ABC):
             mate = [mate]
 
         cosmic_debt = 0
+        cd_gain_mod = 1
+        cd_loss_mod = 1
 
         cat_params = {
             "ID": cls.get_free_id(),
