@@ -110,6 +110,8 @@ class NewCatFactory(BaseCatFactory, ABC):
             "moons": moons,
             "status": status,
             "cosmic_debt": cosmic_debt,
+            "cd_gain_mod": cd_gain_mod,
+            "cd_loss_mod": cd_loss_mod,
             "backstory": overrides.get(
                 "backstory",
                 cls._get_random_backstory_from_status(status, age),

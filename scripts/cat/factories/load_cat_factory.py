@@ -129,9 +129,6 @@ class LoadCatFactory(BaseCatFactory):
             "pelt": pelt,
             "moons": kwargs["moons"],
             "status": status,
-            "cosmic_debt": cosmic_debt,
-            "cd_gain_mod": cd_gain_mod,
-            "cd_loss_mod": cd_loss_mod,
             "backstory": backstory,
             "skills": skills,
             "personality": cls._build_personality(
@@ -146,6 +143,9 @@ class LoadCatFactory(BaseCatFactory):
             "experience": kwargs.get("experience"),
             "birth_cooldown": kwargs.get("birth_cooldown", 0),
             "specsuffix_hidden": kwargs.get("specsuffix_hidden", False),
+            "cosmic_debt": cosmic_debt,
+            "cd_gain_mod": cd_gain_mod,
+            "cd_loss_mod": cd_loss_mod,
         }
 
         cat = Cat(**cat_params)

@@ -2275,12 +2275,11 @@ class Cat:
 
     @property
     def cosmic_debt(self):
-        return self.cosmic_debt
+        return self._cosmic_debt
 
     @cosmic_debt.setter
-    def cosmic_debt(self, cosmic_debt: float):
-        cosmic_debt = 0
-        self.cosmic_debt = cosmic_debt
+    def cosmic_debt(self, value: int):
+        self._cosmic_debt = value
 
     @property
     def moons(self):
