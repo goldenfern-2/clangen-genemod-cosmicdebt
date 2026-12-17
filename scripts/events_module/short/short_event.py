@@ -392,10 +392,12 @@ class ShortEvent:
             )
 
         # affect cd
-        if self.m_c["cosmic_debt_change"]:
-            self.handle_cosmic_debt_change(self.m_c, self.m_c["cosmic_debt_change"])
-        if self.r_c["cosmic_debt_change"]:
-            self.handle_cosmic_debt_change(self.r_c, self.r_c["cosmic_debt_change"])
+        if self.m_c["cosmic_debt_change"] != 0:
+            self.handle_cosmic_debt_change(self.main_cat, self.m_c["cosmic_debt_change"])
+        if self.m_c["cosmic_debt_change"] != 0:
+            self.handle_cosmic_debt_change(self.random_cat, self.r_c["cosmic_debt_change"])
+
+        
 
 
         # adjust text again to account for info that wasn't available when we do rel changes
@@ -1082,17 +1084,11 @@ class ShortEvent:
             self.herb_notice = i18n.t(
                 "screens.med_den.gain_event", herbs=adjust_list_text(herb_list)
             )
-    def handle_cosmic_debt_change(self, cat, cd_change):
+    def handle_cosmic_debt_change(self, cat, cd_change_one):
         """changes a cat's CD if specified in the event"""
-        new_cd = cat.cosmic_debt()
-        if cd_change < 0:
-            cd_change = cd_change * cat.cd_loss_mod
-        elif cd_change > 0:
-            cd_change = cd_change * cat.cd_gain_mod
-
-        new_cd += cd_change
-        
-        cat.cosmic_debt = new_cd
+        cat.change_cosmic_debt(
+            cd_change = cd_change_one
+        )
 
 
     def __repr__(self):

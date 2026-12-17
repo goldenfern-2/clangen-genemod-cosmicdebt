@@ -786,6 +786,18 @@ class Cat:
         self.starclan_affinity += starclan_change
         self.dark_forest_affinity += dark_forest_change
 
+    def change_cosmic_debt(self, cd_change: float):
+        new_cd = self.cosmic_debt
+
+        if cd_change < 0:
+            cd_change = cd_change * self.cd_loss_mod
+        elif cd_change > 0:
+            cd_change = cd_change * self.cd_gain_mod
+
+        new_cd += cd_change
+
+        self.cosmic_debt = new_cd
+
     def manage_outside_trait(self):
         """To be run every moon on outside cats
         to keep trait and skills making sense."""
