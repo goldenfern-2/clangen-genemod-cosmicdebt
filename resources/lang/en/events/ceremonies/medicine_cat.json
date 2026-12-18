@@ -731,7 +731,8 @@
         "event_id": "med_adult_role_switch0",
         "involved_cats": {
             "m_c": {
-                "past_status": [ "-healer apprentice" ]
+                "past_status": [ "-healer apprentice" ],
+                "cosmic_debt_change": -3
             }
         },
         "strings": [

@@ -97,7 +97,8 @@
         "event_id": "mediator_adult_role_switch0",
         "involved_cats": {
             "m_c": {
-                "past_status": ["-mediator apprentice"]
+                "past_status": ["-mediator apprentice"],
+                "cosmic_debt_change": -2
             }
         },
         "strings": [
