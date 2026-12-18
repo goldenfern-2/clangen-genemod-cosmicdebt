@@ -1,4 +1,34 @@
 {
+  "newleaf_kits": {
+    "card_art": "behavior/mouths_to_feed.png",
+    "modifiers": {
+      "pregnancy.kit_seasons": [ "Newleaf" ]
+    }
+  },
+  "greenleaf_kits": {
+    "card_art": "behavior/mouths_to_feed.png",
+    "modifiers": {
+      "pregnancy.kit_seasons": [ "Greenleaf" ]
+    }
+  },
+  "leaffall_kits": {
+    "card_art": "behavior/mouths_to_feed.png",
+    "modifiers": {
+      "pregnancy.kit_seasons": [ "Leaf-fall" ]
+    }
+  },
+  "leafbare_kits": {
+    "card_art": "behavior/mouths_to_feed.png",
+    "modifiers": {
+      "pregnancy.kit_seasons": [ "Leaf-bare" ]
+    }
+  },
+  "anestrus": {
+    "card_art": "behavior/mouths_to_feed.png",
+    "modifiers": {
+      "pregnancy.kit_seasons": [ "Newleaf", "Greenleaf", "Leaf-fall" ]
+    }
+  },
   "kit_season": {
     "card_art": "behavior/mouths_to_feed.png",
     "modifiers": {
