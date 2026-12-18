@@ -92,7 +92,8 @@
             ],
             "skill": [
                 "FIGHTER,2"
-            ]
+            ],
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -160,7 +161,8 @@
                 "bloodthirsty",
                 "fierce",
                 "arrogant"
-            ]
+            ],
+            "cosmic_debt_change": 11
         },
         "history": [
             {
@@ -226,7 +228,8 @@
             ],
             "skill": [
                 "FIGHTER,2"
-            ]
+            ],
+            "cosmic_debt_change": 12
         },
         "history": [
             {
@@ -293,7 +296,8 @@
             "skill": [
                 "FIGHTER,2",
                 "CLEVER,3"
-            ]
+            ],
+            "cosmic_debt_change": 11
         },
         "history": [
             {
@@ -359,8 +363,9 @@
                 "healer"
             ],
             "group": [
-                "player_clan"
-            ]
+                "match:m_c"
+            ],
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -429,8 +434,9 @@
                 "healer"
             ],
             "group": [
-                "player_clan"
-            ]
+                "match:m_c"
+            ],
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -500,7 +506,8 @@
             ],
             "group": [
                 "player_clan"
-            ]
+            ],
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -574,7 +581,8 @@
             ],
             "group": [
                 "player_clan"
-            ]
+            ],
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -641,7 +649,8 @@
             "status": [
                 "healer apprentice",
                 "healer"
-            ]
+            ],
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -708,7 +717,8 @@
             "status": [
                 "medicine cat apprentice",
                 "medicine cat"
-            ]
+            ],
+            "cosmic_debt_change": 13
         },
         "history": [
             {
@@ -775,7 +785,8 @@
             "status": [
                 "medicine cat apprentice",
                 "medicine cat"
-            ]
+            ],
+            "cosmic_debt_change": 13
         },
         "history": [
             {
@@ -843,7 +854,8 @@
                 "medicine cat apprentice",
                 "medicine cat"
             ],
-            "skill": ["-CLEVER,0"]
+            "skill": ["-CLEVER,0"],
+            "cosmic_debt_change": 12
         },
         "history": [
             {
@@ -1093,7 +1105,8 @@
                 "responsible",
                 "righteous"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "age": [
@@ -1102,7 +1115,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "history": [
             {
@@ -1167,7 +1181,8 @@
                 "loving",
                 "responsible"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "age": [
@@ -1175,7 +1190,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "history": [
             {
@@ -1317,7 +1333,8 @@
             "status": [
                 "any"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 5
         },
         "r_c": {
             "age": [
@@ -1704,7 +1721,8 @@
                 "leader"
             ],
             "relationship_status": [ "knows_of_only", "likes" ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "status": [
@@ -1712,7 +1730,8 @@
                 "warrior",
                 "deputy",
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "history": [
             {
@@ -1767,7 +1786,8 @@
                 "leader"
             ],
             "relationship_status": [ "knows_of_only", "likes" ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -6
         },
         "r_c": {
             "status": [
@@ -1775,7 +1795,8 @@
                 "warrior",
                 "deputy",
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "history": [
             {
@@ -1829,7 +1850,8 @@
                 "leader"
             ],
             "relationship_status": [ "knows_of_only", "likes" ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "status": [
@@ -1837,7 +1859,8 @@
                 "warrior",
                 "deputy",
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 4
         },
         "history": [
             {
@@ -1891,7 +1914,8 @@
                 "leader"
             ],
             "dies": true,
-            "relationship_status": [ "knows_of_only", "likes" ]
+            "relationship_status": [ "knows_of_only", "likes" ],
+            "cosmic_debt_change": -6
         },
         "r_c": {
             "age": [
@@ -1900,7 +1924,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 4
         },
         "history": [
             {
@@ -2218,7 +2243,8 @@
                 "warrior",
                 "deputy",
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 7
         },
         "history": [
             {
@@ -2551,14 +2577,16 @@
                 "deputy",
                 "leader"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "status": [
                 "warrior",
                 "deputy",
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "multiclan_cat": [
             [ "status:warrior", "clancat", "meeting" ],
@@ -2824,7 +2852,8 @@
             "status": [
                 "warrior", "deputy", "leader"
             ],
-            "dies": false
+            "dies": false,
+            "cosmic_debt_change": 2
         },
         "m_c": {
             "status": ["apprentice", "warrior", "deputy", "leader"],
@@ -2873,7 +2902,8 @@
             "status": [
                 "warrior", "deputy", "leader"
             ],
-            "dies": false
+            "dies": false,
+            "cosmic_debt_change": 2
         },
         "m_c": {
             "status": ["apprentice", "warrior", "deputy", "leader"],
@@ -2924,7 +2954,8 @@
             "status": [
                 "warrior", "deputy", "leader"
             ],
-            "dies": false
+            "dies": false,
+            "cosmic_debt_change": 1
         },
         "m_c": {
             "status": ["warrior", "deputy", "leader"],
@@ -3010,7 +3041,8 @@
             "status": [
                 "leader"
             ],
-            "dies": false
+            "dies": false,
+            "cosmic_debt_change": 2
         },
         "m_c": {
             "status": ["warrior", "deputy"],
@@ -3390,7 +3422,8 @@
                 "loyal",
                 "vengeful",
                 "bloodthirsty"
-            ]
+            ],
+            "cosmic_debt_change": 15
         },
         "history": [
             {
@@ -3463,7 +3496,8 @@
                 "righteous",
                 "loyal",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 15
         },
         "history": [
             {
@@ -3528,7 +3562,8 @@
             "status": [
                 "warrior",
                 "deputy"
-            ]
+            ],
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -3599,7 +3634,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 9
         },
         "history": [
             {
@@ -3965,7 +4001,8 @@
                 "thoughtful",
                 "strange"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "multiclan_cat": [
             [ "clancat", "exists", "meeting", "status:any_healer" ]
@@ -4448,7 +4485,8 @@
             "skill": [
                 "CLEVER,2",
                 "HUNTER,3"
-            ]
+            ],
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -4519,7 +4557,8 @@
             ],
             "skill": [
                 "-RUNNER,2"
-            ]
+            ],
+            "cosmic_debt_change": -1
         },
         "relationships": [
             {
@@ -4578,7 +4617,8 @@
                 "righteous",
                 "vengeful"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "age": [
@@ -4587,7 +4627,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -4831,7 +4872,8 @@
         "r_c": {
             "age": [
                 "-kitten"
-            ]
+            ],
+            "cosmic_debt_change": 10
         },
         "m_c": {
             "age": [
@@ -5104,7 +5146,8 @@
             ],
             "skill": [
                 "FIGHTER,1"
-            ]
+            ],
+            "cosmic_debt_change": 20
         },
         "history": [
             {
@@ -5164,7 +5207,8 @@
                 "warrior",
                 "deputy",
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 20
         },
         "history": [
             {
@@ -5232,7 +5276,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 18
         },
         "history": [
             {
@@ -5345,7 +5390,8 @@
                 "responsible",
                 "thoughtful"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -2
         },
         "r_c": {
             "status": [
@@ -5420,7 +5466,8 @@
                 "responsible",
                 "thoughtful"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -5495,7 +5542,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -5629,7 +5677,8 @@
         "frequency": 4,
         "event_text": "m_c, already feeling weak, couldn't make it through a case of whitecough.",
         "m_c": {
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -5654,7 +5703,8 @@
         "frequency": 4,
         "event_text": "m_c was too weak to recover from an illness and passed away.",
         "m_c": {
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -5679,7 +5729,8 @@
         "frequency": 4,
         "event_text": "m_c was taken quickly by a case of greencough.",
         "m_c": {
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -6029,7 +6080,8 @@
                 "righteous",
                 "vengeful"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "age": [
@@ -6037,7 +6089,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "history": [
             {
@@ -6098,7 +6151,8 @@
                 "righteous",
                 "vengeful"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "age": [
@@ -6106,7 +6160,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "history": [
             {
@@ -6167,7 +6222,8 @@
                 "righteous",
                 "vengeful"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "age": [
@@ -6175,7 +6231,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "history": [
             {
@@ -6232,7 +6289,8 @@
                 "loving",
                 "responsible"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "age": [
@@ -6240,7 +6298,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "history": [
             {
@@ -6296,7 +6355,8 @@
                 "loving",
                 "responsible"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "age": [
@@ -6304,7 +6364,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "history": [
             {
@@ -6362,7 +6423,8 @@
                 "righteous",
                 "vengeful"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "age": [
@@ -6370,7 +6432,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "history": [
             {
@@ -6434,7 +6497,8 @@
                 "righteous",
                 "vengeful"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "history": [
             {
@@ -6499,7 +6563,8 @@
                 "righteous",
                 "vengeful"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "status": [
@@ -6508,7 +6573,8 @@
                 "healer apprentice",
                 "healer",
                 "deputy"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -6619,7 +6685,8 @@
                 "strange",
                 "wise"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "multiclan_cat": [
             [ "clancat", "exists", "meeting", "status:apprentice" ]
@@ -6849,7 +6916,8 @@
             "status": [
                 "leader"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -6879,7 +6947,8 @@
             "status": [
                 "leader"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -6909,7 +6978,8 @@
             "status": [
                 "leader"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -7113,7 +7183,8 @@
         "r_c": {
             "status": [
                 "-kitten"
-            ]
+            ],
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -7186,7 +7257,8 @@
                 "righteous",
                 "fierce",
                 "cold"
-            ]
+            ],
+            "cosmic_debt_change": 15
         },
         "history": [
             {
@@ -7244,7 +7316,8 @@
             "skill": [
                 "FIGHTER,2"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 5
         },
         "r_c": {
             "status": [
@@ -7261,7 +7334,8 @@
                 "fierce",
                 "cold"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 12
         },
         "history": [
             {
@@ -7356,7 +7430,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 12
         },
         "history": [
             {
@@ -7430,7 +7505,8 @@
                 "thoughtful",
                 "vengeful"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -6
         },
         "r_c": {
             "age": [
@@ -7451,7 +7527,8 @@
                 "strange",
                 "vengeful",
                 "wise"
-            ]
+            ],
+            "cosmic_debt_change": 17
         },
         "history": [
             {
@@ -7551,7 +7628,8 @@
                 "responsible",
                 "righteous"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -5
         },
         "r_c": {
             "age": [
@@ -7560,7 +7638,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -7643,7 +7722,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 15
         },
         "history": [
             {
@@ -7678,7 +7758,8 @@
                 "troublesome",
                 "lonesome"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -7728,7 +7809,8 @@
                 "vengeful",
                 "strange"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 2
         },
         "history": [
             {
@@ -7785,7 +7867,8 @@
             ],
             "skill": [
                 "FIGHTER,1"
-            ]
+            ],
+            "cosmic_debt_change": 16
         },
         "history": [
             {
@@ -8419,7 +8502,8 @@
         "frequency": 2,
         "event_text": "m_c came down with a mysterious illness that worsened rapidly. Within days, {PRONOUN/m_c/subject} {VERB/m_c/were/was} cold in {PRONOUN/m_c/poss} nest.",
         "m_c": {
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -8441,7 +8525,8 @@
         "frequency": 1,
         "event_text": "m_c came down with a mysterious illness that worsened rapidly. No treatment seemed to improve the symptoms, and m_c died within days.",
         "m_c": {
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -8461,7 +8546,8 @@
         "frequency": 1,
         "event_text": "Despite an abundance of fresh-kill, m_c complained of hunger. {PRONOUN/m_c/poss/CAP} Clanmates agreed {PRONOUN/m_c/subject} looked strangely skeletal. No matter how much m_c ate, {PRONOUN/m_c/subject} could not fend off this mysterious starvation.",
         "m_c": {
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -8488,7 +8574,8 @@
         "frequency": 1,
         "event_text": "Despite the steady supply of fresh-kill, m_c complained of hunger. {PRONOUN/m_c/poss/CAP} Clanmates agreed {PRONOUN/m_c/subject} looked strangely skeletal. No matter how much m_c ate, {PRONOUN/m_c/subject} could not fend off this mysterious starvation.",
         "m_c": {
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 1
         },
         "history": [
             {
@@ -8723,7 +8810,8 @@
             ],
             "skill": [
                 "FIGHTER,2"
-            ]
+            ],
+            "cosmic_debt_change": 7
         },
         "history": [
             {
@@ -8817,7 +8905,8 @@
                 "warrior",
                 "deputy",
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "new_cat": [
             [ "old_name", "clancat", "exists", "meeting", "status:deputy" ]
@@ -8890,7 +8979,8 @@
             "status": ["deputy"]
         },
         "r_c": {
-            "status": ["warrior", "leader", "apprentice"]
+            "status": ["warrior", "leader", "apprentice"],
+            "cosmic_debt_change": 11
         },
         "history": [
             {
@@ -8962,7 +9052,8 @@
             "skill": [
                 "CLEVER,1",
                 "INSIGHTFUL,2"
-            ]
+            ],
+            "cosmic_debt_change": 13
         },
         "history": [
             {
@@ -9029,7 +9120,8 @@
                 "rebellious",
                 "troublesome",
                 "fierce"
-            ]
+            ],
+            "cosmic_debt_change": 12
         },
         "history": [
             {
@@ -9089,14 +9181,16 @@
                 "PROPHET,1",
                 "STAR,1"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 5
         },
         "r_c": {
             "age": [
                 "-kitten",
                 "-adolescent"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -9166,7 +9260,8 @@
             "dies": true
         },
         "r_c": {
-            "age": [ "young adult", "adult", "senior adult" ]
+            "age": [ "young adult", "adult", "senior adult" ],
+            "cosmic_debt_change": 5
         },
         "new_cat": [
             [ "meeting", "rogue", "age:adult", "exists" ]
@@ -9227,7 +9322,8 @@
             "dies": true
         },
         "r_c": {
-            "age": [ "young adult", "adult", "senior adult" ]
+            "age": [ "young adult", "adult", "senior adult" ],
+            "cosmic_debt_change": 5
         },
         "new_cat": [
             [ "meeting", "rogue", "age:adult", "exists" ]
@@ -9286,7 +9382,8 @@
         },
         "r_c": {
             "age": [ "young adult", "adult", "senior adult" ],
-            "backstory": [ "rogue1", "rogue2", "rogue3", "refugee4", "tragedy_survivor2", "guided2" ]
+            "backstory": [ "rogue1", "rogue2", "rogue3", "refugee4", "tragedy_survivor2", "guided2" ],
+            "cosmic_debt_change": 5
         },
         "new_cat": [
             [ "meeting", "rogue", "age:senior adult", "exists" ]
@@ -9351,7 +9448,8 @@
             "dies": true
         },
         "r_c": {
-            "age": [ "young adult", "adult", "senior adult" ]
+            "age": [ "young adult", "adult", "senior adult" ],
+            "cosmic_debt_change": 5
         },
         "new_cat": [
             [ "age:adult", "backstory:disgraced1, ostracized_warrior, disgraced3", "clancat", "exiled", "change_clan", "exists" ]
@@ -9434,7 +9532,8 @@
             "status": [
                 "healer",
                 "healer apprentice"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "r_c": {
             "dies": true
@@ -9637,7 +9736,8 @@
             "skill": [
                 "FIGHTER,1"
             ],
-            "dies": false
+            "dies": false,
+            "cosmic_debt_change": 5
         },
         "history": [
             {
@@ -9669,7 +9769,8 @@
             "status": [
                 "any"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": 2
         },
         "r_c": {
             "age": [
@@ -9994,7 +10095,8 @@
         "r_c": {
             "age": [
                 "-kitten"
-            ]
+            ],
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -10065,7 +10167,8 @@
                 "warrior",
                 "deputy",
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 11
         },
         "history": [
             {
@@ -10134,7 +10237,8 @@
                 "warrior",
                 "deputy",
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 13
         },
         "history": [
             {
@@ -10205,7 +10309,8 @@
                 "warrior",
                 "deputy",
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 12
         },
         "history": [
             {
@@ -10376,7 +10481,8 @@
             "dies": true
         },
         "r_c": {
-            "age": ["-newborn", "-kitten"]
+            "age": ["-newborn", "-kitten"],
+            "cosmic_debt_change": 8
         },
         "history": [
             {
@@ -10450,7 +10556,8 @@
             "dies": true
         },
         "r_c": {
-            "age": ["any"]
+            "age": ["any"],
+            "cosmic_debt_change": 10
         },
         "history": [
             {
@@ -10524,7 +10631,8 @@
             "dies": true
         },
         "r_c": {
-            "age": ["any"]
+            "age": ["any"],
+            "cosmic_debt_change": 12
         },
         "history": [
             {
