@@ -189,7 +189,7 @@ class ShortEvent:
                 if "max_cosmic_debt" not in r_c_info:
                     r_c_info["max_cosmic_debt"] = 999
                 if "cosmic_debt_change" not in r_c_info:
-                    r_c_info["cosmic_debt_change"] = 0
+                    r_c_info["cosmic_debt_change"] = 0  
 
         self.new_cat_attributes = new_cat if new_cat else []
         self.exclude_involved = exclude_involved if exclude_involved else []
@@ -396,9 +396,9 @@ class ShortEvent:
         # affect cd
         if self.m_c["cosmic_debt_change"] != 0:
             self.handle_cosmic_debt_change(self.main_cat, self.m_c["cosmic_debt_change"])
-
-        
-
+        if self.r_c and "cosmic_debt_change" in self.r_c:
+            if self.r_c["cosmic_debt_change"] != 0:
+                self.handle_cosmic_debt_change(self.random_cat, self.r_c["cosmic_debt_change"])
 
         # adjust text again to account for info that wasn't available when we do rel changes
         self.text = event_text_adjust(

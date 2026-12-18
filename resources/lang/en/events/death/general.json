@@ -25,7 +25,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 10
         },
         "exclude_involved": [
             "r_c"
