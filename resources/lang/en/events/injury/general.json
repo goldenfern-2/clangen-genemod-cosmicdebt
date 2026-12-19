@@ -45,7 +45,8 @@
                 "daring",
                 "impulsive",
                 "troublesome"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "injury": [
             {
@@ -73,7 +74,8 @@
             "status": [
                 "healer",
                 "healer apprentice"
-            ]
+            ],
+            "cosmic_debt_change": 4
         },
         "r_c": { },
         "history": [
@@ -149,7 +151,8 @@
                 "daring",
                 "impulsive",
                 "troublesome"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "injury": [
             {
@@ -194,7 +197,8 @@
                 "impulsive",
                 "noisy",
                 "troublesome"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -225,7 +229,8 @@
                 "daring",
                 "impulsive",
                 "troublesome"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -256,7 +261,8 @@
                 "daring",
                 "impulsive",
                 "troublesome"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "injury": [
             {
@@ -301,7 +307,8 @@
                 "impulsive",
                 "noisy",
                 "troublesome"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -383,7 +390,8 @@
                 "adult",
                 "senior adult",
                 "senior"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -428,7 +436,8 @@
         "r_c": {
             "status": [
                 "kitten"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -808,7 +817,8 @@
                 "compassionate",
                 "thoughtful",
                 "wise"
-            ]
+            ],
+            "cosmic_debt_change": -1
         },
         "r_c": {
             "age": [
@@ -833,7 +843,8 @@
             ],
             "relationship_status": [
                 "dislikes"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "injury": [
             {
@@ -903,7 +914,8 @@
                 "fierce",
                 "bloodthirsty",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": -2
         },
         "r_c": {
             "age": [
@@ -915,7 +927,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "injury": [
             {
@@ -1009,7 +1022,8 @@
                 "fierce",
                 "bloodthirsty",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": -2
         },
         "r_c": {
             "age": [
@@ -1021,7 +1035,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "injury": [
             {
@@ -1086,7 +1101,8 @@
                 "daring",
                 "fierce",
                 "troublesome"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -1133,7 +1149,8 @@
                 "competitive",
                 "flamboyant",
                 "rebellious"
-            ]
+            ],
+            "cosmic_debt_change": 4
         },
         "injury": [
             {
@@ -1258,12 +1275,14 @@
         "m_c": {
             "status": [
                 "kitten"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "r_c": {
             "status": [
                 "-kitten"
-            ]
+            ],
+            "cosmic_debt_change": -5
         },
         "injury": [
             {
@@ -1328,7 +1347,8 @@
                 "adult",
                 "senior adult",
                 "senior"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "injury": [
             {
@@ -1367,7 +1387,8 @@
                 "adult",
                 "senior adult",
                 "senior"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "injury": [
             {
@@ -1408,7 +1429,8 @@
                 "adult",
                 "senior adult",
                 "senior"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "injury": [
             {
@@ -1446,7 +1468,8 @@
         "m_c": {
             "status": [
                 "kitten"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -1555,7 +1578,8 @@
                 "daring",
                 "playful",
                 "troublesome"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "injury": [
             {
@@ -1660,7 +1684,8 @@
             "status": [
                 "kitten",
                 "apprentice"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -1769,7 +1794,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "injury": [
             {
@@ -1849,7 +1875,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -1906,7 +1933,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -1967,7 +1995,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": -2
         },
         "r_c": {
             "age": [
@@ -1979,7 +2008,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -2042,7 +2072,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": -3
         },
         "r_c": {
             "age": [
@@ -2050,7 +2081,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -2106,7 +2138,8 @@
                 "daring",
                 "fierce",
                 "troublesome"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -2147,7 +2180,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -2226,7 +2260,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -2286,7 +2321,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": -2
         },
         "r_c": {
             "age": [
@@ -2298,7 +2334,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -2395,7 +2432,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "injury": [
             {
@@ -2449,7 +2487,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": -2
         },
         "r_c": {
             "age": [
@@ -2461,7 +2500,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "injury": [
             {
@@ -2533,12 +2573,14 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": -3
         },
         "r_c": {
             "status": [
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 4
         },
         "injury": [
             {
@@ -2624,12 +2666,14 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": -4
         },
         "r_c": {
             "status": [
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "injury": [
             {
@@ -2733,7 +2777,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "injury": [
             {
@@ -2808,7 +2853,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 4
         },
         "injury": [
             {
@@ -2862,7 +2908,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": -4
         },
         "r_c": {
             "age": [
@@ -2876,7 +2923,8 @@
                 "warrior",
                 "deputy",
                 "leader"
-            ]
+            ],
+            "cosmic_debt_change": 4
         },
         "injury": [
             {
@@ -2945,7 +2993,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "injury": [
             {
@@ -3002,7 +3051,8 @@
                 "daring",
                 "fierce",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": -3
         },
         "r_c": {
             "age": [
@@ -3010,7 +3060,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "injury": [
             {
@@ -3071,7 +3122,8 @@
             ],
             "skill": [
                 "-FIGHTER,2"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "r_c": {
             "status": [
@@ -3083,7 +3135,8 @@
                 "daring",
                 "strict",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "injury": [
             {
@@ -3142,7 +3195,8 @@
             ],
             "skill": [
                 "-FIGHTER,2"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "r_c": {
             "status": [
@@ -3159,7 +3213,8 @@
             ],
             "relationship_status": [
                 "dislikes"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "injury": [
             {
@@ -3233,7 +3288,8 @@
             ],
             "skill": [
                 "-FIGHTER,3"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "r_c": {
             "relationship_status": [ "dislikes", "avoids" ],
@@ -3253,7 +3309,8 @@
                 "fierce",
                 "strict",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "injury": [
             {
@@ -3317,7 +3374,8 @@
             ],
             "skill": [
                 "-FIGHTER,3"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "r_c": {
             "age": [
@@ -3336,7 +3394,8 @@
                 "fierce",
                 "strict",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 4
         },
         "injury": [
             {
@@ -3397,7 +3456,8 @@
             ],
             "skill": [
                 "-FIGHTER,3"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "r_c": {
             "age": [
@@ -3419,7 +3479,8 @@
             ],
             "relationship_status": [
                 "dislikes"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "injury": [
             {
@@ -3473,7 +3534,8 @@
         "m_c": {
             "status": [
                 "apprentice"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "injury": [
             {
@@ -3514,7 +3576,8 @@
             ],
             "relationship_status": [
                 "app/mentor"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "r_c": {
             "status": [
@@ -3538,7 +3601,8 @@
                 "strict",
                 "troublesome",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "injury": [
             {
@@ -3618,7 +3682,8 @@
             ],
             "relationship_status": [
                 "app/mentor"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "r_c": {
             "age": [
@@ -3643,10 +3708,11 @@
                 "strict",
                 "troublesome",
                 "vengeful"
-            ]
+            ],
+            "cosmic_debt_change": 5
         },
         "multiclan_cat": [
-            [ "clancat", "exists", "meeting", "status:warrior" ]
+            [ "clancat", "exists", "meeting", "status:warrior", "cosmic_debt_change:5" ]
         ],
         "injury": [
             {
