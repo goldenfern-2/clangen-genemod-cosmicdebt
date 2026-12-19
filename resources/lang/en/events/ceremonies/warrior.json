@@ -19,7 +19,8 @@
                 "status": [
                     "warrior",
                     "deputy"
-                ]
+                ],
+                "cosmic_debt_change": -2
             }
         },
         "strings": [
@@ -71,7 +72,8 @@
                     "deputy",
                     "leader",
                     "elder"
-                ]
+                ],
+                "cosmic_debt_change": -2
             }
         },
         "strings": [
@@ -225,7 +227,8 @@
                     "warrior",
                     "deputy",
                     "leader"
-                ]
+                ],
+                "cosmic_debt_change": -2
             }
         },
         "strings": [
@@ -493,7 +496,8 @@
                     "deputy",
                     "leader",
                     "elder"
-                ]
+                ],
+                "cosmic_debt_change": -2
             }
         },
         "strings": [
@@ -545,7 +549,8 @@
                     "deputy",
                     "leader",
                     "elder"
-                ]
+                ],
+                "cosmic_debt_change": -2
             }
         },
         "strings": [
@@ -678,7 +683,8 @@
                     "deputy",
                     "leader",
                     "elder"
-                ]
+                ],
+                "cosmic_debt_change": -2
             },
             "r_c1": {
                 "group": [
@@ -988,7 +994,8 @@
                     "warrior",
                     "deputy",
                     "leader"
-                ]
+                ],
+                "cosmic_debt_change": -2
             }
         },
         "strings": [
@@ -1209,7 +1216,8 @@
                     "warrior",
                     "deputy",
                     "leader"
-                ]
+                ],
+                "cosmic_debt_change": -2
             }
         },
         "strings": [
@@ -1610,7 +1618,8 @@
                     "warrior",
                     "deputy",
                     "leader"
-                ]
+                ],
+                "cosmic_debt_change": -2
             }
         },
         "strings": [
@@ -1708,7 +1717,8 @@
                     "warrior",
                     "deputy",
                     "leader"
-                ]
+                ],
+                "cosmic_debt_change": -2
             }
         },
         "strings": [

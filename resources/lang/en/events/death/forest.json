@@ -148,7 +148,8 @@
             ],
             "skill": [
                 "-RUNNER,2"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "history": [
             {
@@ -283,7 +284,8 @@
                 "daring",
                 "loyal"
             ],
-            "dies": true
+            "dies": true,
+            "cosmic_debt_change": -10
         },
         "history": [
             {

@@ -6,7 +6,8 @@
                 "age": [
                     "senior adult",
                     "senior"
-                ]
+                ],
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -26,7 +27,8 @@
                 "age": [
                     "senior adult",
                     "senior"
-                ]
+                ],
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -47,7 +49,8 @@
                         "rebellious",
                         "charismatic"
                     ]
-                }
+                },
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -68,7 +71,8 @@
                         "vengeful"
                     ]
                 },
-                "past_status": ["warrior"]
+                "past_status": ["warrior"],
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -92,7 +96,8 @@
                         "righteous",
                         "vengeful"
                     ]
-                }
+                },
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -114,7 +119,8 @@
                         "gloomy",
                         "lonesome"
                     ]
-                }
+                },
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -125,7 +131,8 @@
         "event_id": "elder_adol_retire0",
         "involved_cats": {
             "m_c": {
-                "age": ["adolescent"]
+                "age": ["adolescent"],
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -136,7 +143,8 @@
         "event_id": "elder_adol_retire1",
         "involved_cats": {
             "m_c": {
-                "age": ["adolescent"]
+                "age": ["adolescent"],
+                "cosmic_debt_change": 2
             },
             "r_c0": {
                 "status": ["leader"],
@@ -154,7 +162,8 @@
         "event_id": "elder_adult_retire0",
         "involved_cats": {
             "m_c": {
-                "age": ["-senior", "-adolescent"]
+                "age": ["-senior", "-adolescent"],
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -165,7 +174,8 @@
         "event_id": "elder_adult_retire1",
         "involved_cats": {
             "m_c": {
-                "age": ["-senior", "-adolescent"]
+                "age": ["-senior", "-adolescent"],
+                "cosmic_debt_change": 2
             },
             "r_c0": {
                 "status": ["leader"],
@@ -186,7 +196,8 @@
                 "health": {
                     "condition": ["-grief_stricken", "-deaf", "-blind", "-lasting_grief", "-recovering_from_birth", "-lingering_shock", "-allergies", "-persistent_headaches", "-seizure_prone", "-raspy_lungs"],
                     "working": false
-                }
+                },
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -200,7 +211,8 @@
                 "age": [
                     "senior adult",
                     "senior"
-                ]
+                ],
+                "cosmic_debt_change": 2
             }
         },
         "poi": {
@@ -221,7 +233,8 @@
                 ],
                 "stat": {
                     "trait": ["-strict", "-ambitious", "-competitive", "-adventurous"]
-                }
+                },
+                "cosmic_debt_change": 2
             },
             "r_c0": {
                 "status": ["elder"],
@@ -239,7 +252,8 @@
     {
         "event_id": "elder_POI_gathering",
         "involved_cats": {
-            "m_c": {}
+            "m_c": {
+                "cosmic_debt_change": 2}
         },
         "poi": {
             "category": "gathering"
@@ -254,7 +268,8 @@
             "m_c": {
                 "health": {
                     "working": true
-                }
+                },
+                "cosmic_debt_change": 2
             }
         },
         "poi": {
@@ -271,7 +286,8 @@
                 "age": [
                     "senior adult",
                     "senior"
-                ]
+                ],
+                "cosmic_debt_change": 2
             },
             "r_c0": {
                 "stat": {
@@ -305,7 +321,8 @@
                 ],
                 "stat": {
                     "trait": ["-adventurous", "-daring", "-fierce", "-bold", "-ambitious", "-arrogant", "-confident", "-bloodthirsty", "-cold"]
-                }
+                },
+                "cosmic_debt_change": 2
             }
         },
         "poi": {
@@ -339,7 +356,8 @@
                         "shameless"
                     ]
                 },
-                "backstory": ["-clanborn", "-clan_founder", "-stolenkit1", "-stolenkit2", "-stolenkit3", "-stolenkit4", "-orphaned2", "-outsider_roots1", "-halfclan1"]
+                "backstory": ["-clanborn", "-clan_founder", "-stolenkit1", "-stolenkit2", "-stolenkit3", "-stolenkit4", "-orphaned2", "-outsider_roots1", "-halfclan1"],
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -365,7 +383,8 @@
                         "nervous"
                     ]
                 },
-                "backstory": ["-clanborn", "-clan_founder", "-stolenkit1", "-stolenkit2", "-stolenkit3", "-stolenkit4", "-orphaned2", "-outsider_roots1", "-halfclan1"]
+                "backstory": ["-clanborn", "-clan_founder", "-stolenkit1", "-stolenkit2", "-stolenkit3", "-stolenkit4", "-orphaned2", "-outsider_roots1", "-halfclan1"],
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -380,7 +399,8 @@
                 "age": [
                     "senior adult",
                     "senior"
-                ]
+                ],
+                "cosmic_debt_change": 2
             }
         },
         "season": ["leaf-fall"],
@@ -396,7 +416,8 @@
                 "age": [
                     "senior adult",
                     "senior"
-                ]
+                ],
+                "cosmic_debt_change": 2
             }
         },
         "season": ["leaf-bare"],
@@ -412,7 +433,8 @@
                 "age": [
                     "senior adult",
                     "senior"
-                ]
+                ],
+                "cosmic_debt_change": 2
             }
         },
         "season": ["newleaf"],
@@ -428,7 +450,8 @@
                 "age": [
                     "senior adult",
                     "senior"
-                ]
+                ],
+                "cosmic_debt_change": 2
             }
         },
         "season": ["greenleaf"],
@@ -451,7 +474,8 @@
                         "LORE,2",
                         "TEACHER,2"
                     ]
-                }
+                },
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -471,7 +495,8 @@
                     "skill": [
                         "KIT,2"
                     ]
-                }
+                },
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -498,7 +523,8 @@
                         "ambitious"
                     ],
                     "must_have_both": false
-                }
+                },
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -514,7 +540,8 @@
                 "age": [
                     "senior adult",
                     "senior"
-                ]
+                ],
+                "cosmic_debt_change": 2
             }
         },
         "poi": {
@@ -531,7 +558,8 @@
                 "age": [
                     "senior",
                     "senior adult"
-                ]
+                ],
+                "cosmic_debt_change": 2
             },
             "r_c0": {
                 "status": [
@@ -575,7 +603,8 @@
                         "wise"
                     ]
                 },
-                "backstory": ["clanborn_backstories", "halfclan1", "outsider_roots1"]
+                "backstory": ["clanborn_backstories", "halfclan1", "outsider_roots1"],
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -589,7 +618,8 @@
                 "age": [
                     "senior adult",
                     "senior"
-                ]
+                ],
+                "cosmic_debt_change": 2
             },
             "r_c0": {
                 "status": [
@@ -635,7 +665,8 @@
                         "strange",
                         "shameless"
                     ]
-                }
+                },
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -659,7 +690,8 @@
                         "flamboyant",
                         "thoughtful"
                     ]
-                }
+                },
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
@@ -681,7 +713,8 @@
                         "fierce",
                         "strict"
                     ]
-                }
+                },
+                "cosmic_debt_change": 2
             }
         },
         "strings": [
