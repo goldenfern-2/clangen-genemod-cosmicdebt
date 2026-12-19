@@ -34,7 +34,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": -2
         },
         "injury": [
             {
@@ -87,7 +88,8 @@
         "m_c": {
             "status": [
                 "any"
-            ]
+            ],
+                "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -121,7 +123,8 @@
                 "daring",
                 "playful",
                 "troublesome"
-            ]
+            ],
+                "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -160,7 +163,8 @@
                 "daring",
                 "playful",
                 "troublesome"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -187,7 +191,8 @@
         "m_c": {
             "status": [
                 "apprentice"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "r_c": {
             "age": [
@@ -262,7 +267,8 @@
             "trait": [
                 "troublesome",
                 "strange"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "r_c": {
             "age": [
@@ -333,7 +339,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": -4
         },
         "injury": [
             {
@@ -401,7 +408,8 @@
             ],
             "status": [
                 "any"
-            ]
+            ],
+            "cosmic_debt_change": -4
         },
         "injury": [
             {
@@ -466,7 +474,8 @@
                 "daring",
                 "impulsive",
                 "attention-seeker"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "r_c": {
             "status": [
@@ -478,7 +487,8 @@
                 "bullying",
                 "daring",
                 "impulsive"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "injury": [
             {
@@ -553,7 +563,8 @@
                 "daring",
                 "impulsive",
                 "attention-seeker"
-            ]
+            ],
+            "cosmic_debt_change": 2
         },
         "r_c": {
             "status": [
@@ -565,7 +576,8 @@
                 "bullying",
                 "daring",
                 "impulsive"
-            ]
+            ],
+            "cosmic_debt_change": 4
         },
         "injury": [
             {
@@ -636,7 +648,8 @@
             ],
             "trait": [
                 "impulsive"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -740,7 +753,8 @@
                 "noisy",
                 "troublesome",
                 "attention-seeker"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {
@@ -865,7 +879,8 @@
                 "responsible",
                 "wise",
                 "sincere"
-            ]
+            ],
+            "cosmic_debt_change": -6
         },
         "injury": [
             {
@@ -944,7 +959,8 @@
     ],
     "status": [
       "any"
-    ]
+    ],
+            "cosmic_debt_change": 1
   },
   "injury": [
     {
@@ -1062,10 +1078,12 @@
             "-shy",
             "-nervous",
             "-insecure"
-        ]
+        ],
+            "cosmic_debt_change": -1
     },
     "r_c": {
-        "status": ["-kitten","-newborn"]
+        "status": ["-kitten","-newborn"],
+            "cosmic_debt_change": -1
     },
     "injury": [
         {

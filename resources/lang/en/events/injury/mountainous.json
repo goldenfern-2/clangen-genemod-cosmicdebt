@@ -101,7 +101,8 @@
                 "daring",
                 "playful",
                 "troublesome"
-            ]
+            ],
+            "cosmic_debt_change": 3
         },
         "injury": [
             {
@@ -140,7 +141,8 @@
                 "adult",
                 "senior adult",
                 "senior"
-            ]
+            ],
+            "cosmic_debt_change": 1
         },
         "injury": [
             {

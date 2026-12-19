@@ -66,7 +66,8 @@
         "m_c": {
             "age": ["any"],
             "status": ["any"],
-            "trait": ["childish", "playful"]
+            "trait": ["childish", "playful"],
+            "cosmic_debt_change": 2
         },
         "injury": [
             {
@@ -91,7 +92,8 @@
         "m_c": {
             "age": ["adolescent"],
             "status": ["apprentice"],
-            "trait": ["adventurous", "bold", "daring", "playful", "childish"]
+            "trait": ["adventurous", "bold", "daring", "playful", "childish"],
+            "cosmic_debt_change": 3
         },
         "injury": [
             {
