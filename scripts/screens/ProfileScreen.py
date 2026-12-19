@@ -1179,6 +1179,9 @@ class ProfileScreen(Screens):
             if alerts:
                 output += "\n".join(alerts)
 
+        # cosmic debt
+        output += f"cosmic debt: {the_cat.cosmic_debt}"
+
         return output
 
     def handle_history_tab_checkbox_tooltip(self):
